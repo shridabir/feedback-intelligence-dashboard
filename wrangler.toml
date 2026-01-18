@@ -1,0 +1,13 @@
+name = "feedback-intelligence-dashboard"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+# D1 Database binding
+[[d1_databases]]
+binding = "DB"
+database_name = "feedback-db"
+database_id = "d6f6d75a-15fe-4809-9fb5-0135caf821be"
+
+# Workers AI binding
+[ai]
+binding = "AI"
